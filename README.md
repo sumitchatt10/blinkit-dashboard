@@ -4,6 +4,9 @@ Blinkit Sales Analytics Dashboard
 Overview -
 This Power BI dashboard provides a comprehensive overview of "Blinkit, India's Last Minute App", with a focus on outlet sales performance, product trends, outlet locations, and customer ratings. It is designed to help stakeholders quickly analyze key metrics, optimize decision-making, and identify performance drivers across various outlet types and sizes.
 
+Screenshot/Demo :
+![Blinkit Dashboard Screenshot](https://github.com/sumitchatt10/Blinkit_Dashboard/blob/main/blinkit%20dashboard.png)
+
 Key Metrics:-
 Total Sales: $1.20M
 Average Sales per Item: $141
@@ -67,5 +70,3 @@ Marketing teams evaluating product category success
 Operations optimizing inventory by outlet type or size
 Executives making data-driven decisions for growth and expansion
 
-Screenshot/Demo :
-![Blinkit Dashboard Screenshot](https://github.com/sumitchatt10/Blinkit_Dashboard/blob/main/blinkit%20dashboard.png)
